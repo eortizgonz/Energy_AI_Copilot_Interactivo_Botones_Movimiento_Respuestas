@@ -1,0 +1,6 @@
+entity,description,source
+ProductionPlan,"Plan vs real por periodo, sitio y tecnologia",SAP MII / CAP
+FinancialValueLoss,"Perdidas por desviacion, disponibilidad, inventario y sobrecostos",ERP / CAP
+CriticalAsset,Estado de activos criticos y riesgo de continuidad,SAP ME / MII
+SafetyEnvironmentalRisk,"Eventos HSE, ambientales y regulatorios",BTP Workflow / CAP
+CorrectiveAction,"Responsables, compromisos y estado de acciones",BTP Workflow

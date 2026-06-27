@@ -1,0 +1,4 @@
+order_id,asset,operation,status,priority,planned_start,planned_end,owner
+MO-1001,INV-07,Cambio modulo potencia,Released,High,2026-06-24 14:00,2026-06-24 18:00,Jefe Electrico
+MO-1002,TRF-03,Inspeccion ventilacion y carga,In Process,High,2026-06-24 10:00,2026-06-24 22:00,Jefe Subestacion
+MO-1003,TUR-21,Analisis vibracional gearbox,Open,Medium,2026-06-25 08:00,2026-06-25 12:00,Jefe Mantenimiento

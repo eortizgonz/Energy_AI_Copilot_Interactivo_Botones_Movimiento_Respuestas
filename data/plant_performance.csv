@@ -1,0 +1,5 @@
+site,technology,plan_mwh,actual_mwh,availability_pct,capacity_factor_pct,quality_index,internal_energy_mwh,energy_per_mwh,status
+Generacion Solar Norte,Solar FV,5200,4850,91.2,28.4,98.1,38,0.0078,Bajo plan
+Parque Eolico Costa,Eolica,36200,37180,96.5,41.0,97.8,64,0.0017,Sobre plan
+Storage Norte,BESS,2100,1980,89.0,18.5,99.0,22,0.0111,Limitado
+Central Termica Backup,Termica,8900,7600,84.3,52.0,96.5,210,0.0276,Bajo despacho

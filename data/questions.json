@@ -1,0 +1,226 @@
+[
+  {
+    "category": "Gerencia General",
+    "question": "¿Estamos cumpliendo el plan de producción diario, semanal y mensual?",
+    "learning": "Compara plan vs real y desviación por periodo.",
+    "source": "MII ProductionPlan",
+    "answer": "Muestra que Solar Norte esta 6.7% bajo plan diario, Eolico Costa 2.7% sobre plan semanal y Termica Backup 14.6% bajo plan mensual. Responsable principal: Operaciones y Comercial Energia.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Gerencia General",
+    "question": "¿Cuál es la principal desviación del día y cuánto dinero representa?",
+    "learning": "Convierte desviación operativa en impacto financiero.",
+    "source": "MII + ERP",
+    "answer": "La desviación principal es Generacion Solar Norte: -350 MWh por INV-07 detenido parcial, con impacto estimado de USD 31.500.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Gerencia General",
+    "question": "¿Dónde estamos perdiendo más valor: mina, planta, mantenimiento, bodega o energía?",
+    "learning": "Prioriza dónde actuar para proteger margen.",
+    "source": "ERP + CAP",
+    "answer": "La mayor perdida visible es inventario/bodega con USD 420.000 inmovilizados; en perdida operacional inmediata destaca mantenimiento/activo INV-07 con USD 31.500 y TUR-21 con riesgo de USD 22.000.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Gerencia General",
+    "question": "¿Qué activo crítico está poniendo en riesgo la continuidad operacional?",
+    "learning": "Identifica activo que puede detener o limitar operación.",
+    "source": "SAP ME + MII",
+    "answer": "TRF-03 es el activo con mayor riesgo de continuidad por temperatura elevada y riesgo financiero estimado de USD 54.000. INV-07 ya afecta cumplimiento diario.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Gerencia General",
+    "question": "¿Cuál es el cuello de botella actual de la operación?",
+    "learning": "Identifica restricción principal.",
+    "source": "MII Bottlenecks",
+    "answer": "El cuello de botella actual es INV-07 limitado en Generacion Solar Norte, con 350 MWh de capacidad perdida y prioridad alta.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Gerencia General",
+    "question": "¿Qué decisiones requieren mi aprobación hoy?",
+    "learning": "Evita retrasos ejecutivos.",
+    "source": "BTP Workflow",
+    "answer": "Aprobar cuadrilla extraordinaria para INV-07, autorizar redistribucion de carga en TRF-03 y priorizar renovacion de permiso ambiental.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Gerencia General",
+    "question": "¿Qué riesgos operacionales, financieros, ambientales o de seguridad pueden escalar?",
+    "learning": "Controla riesgos corporativos.",
+    "source": "CAP RiskEvents",
+    "answer": "Riesgos criticos: INV-07 detenido, trabajo electrico con permiso LOTO, permiso ambiental de respaldo termico proximo a vencer e inventario inmovilizado.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Gerencia General",
+    "question": "¿Qué compromisos críticos están atrasados y quién es responsable?",
+    "learning": "Mejora accountability.",
+    "source": "BTP Workflow",
+    "answer": "Los compromisos abiertos son INV-07, TRF-03, permiso ambiental y optimizacion de inventario. Responsables: Jefe Electrico, Jefe Subestacion, Regulatory Affairs y Supply Chain.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Gerencia General",
+    "question": "¿Qué proyección tenemos para cierre de mes: producción, costo y margen?",
+    "learning": "Anticipa cierre de negocio.",
+    "source": "CAP Forecast",
+    "answer": "Con datos simulados, la proyeccion muestra riesgo de menor produccion en solar y termica, sobrecosto en mantenimiento e inventario, y presion de margen por indisponibilidad de activos.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Gerencia General",
+    "question": "¿Estamos operando mejor o peor que el mes anterior?",
+    "learning": "Mide tendencia de gestión.",
+    "source": "CAP Analytics",
+    "answer": "La app indica tendencia mixta: Eolico mejora por disponibilidad, Solar empeora por INV-07, mantenimiento y bodega muestran desviacion desfavorable.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Operaciones",
+    "question": "¿Cuál era el plan operativo y cuánto se ejecutó realmente?",
+    "learning": "Controla plan vs real operacional.",
+    "source": "MII",
+    "answer": "Plan diario Solar Norte 5.200 MWh vs real 4.850 MWh. Desviacion -350 MWh.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Operaciones",
+    "question": "¿Qué actividad no se cumplió y por qué?",
+    "learning": "Identifica causas raiz.",
+    "source": "ME Orders + MII",
+    "answer": "No se cumplio la generacion solar planificada por indisponibilidad parcial del inversor INV-07.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Operaciones",
+    "question": "¿Qué equipos están disponibles, detenidos o subutilizados?",
+    "learning": "Mejora uso de activos.",
+    "source": "SAP ME",
+    "answer": "INV-07 detenido parcial, BAT-02 limitado, TUR-21 en riesgo y TRF-03 operativo con alerta.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Operaciones",
+    "question": "¿Cuántas horas productivas se perdieron hoy?",
+    "learning": "Cuantifica perdidas operativas.",
+    "source": "MII Assets",
+    "answer": "INV-07 perdio 6.5 horas, BAT-02 4 horas y TUR-21 2 horas en condicion de riesgo.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Operaciones",
+    "question": "¿Qué restricciones impiden cumplir el plan de mañana?",
+    "learning": "Permite anticiparse.",
+    "source": "CAP Restrictions",
+    "answer": "Restricciones: repuesto de INV-07, temperatura TRF-03 y backlog preventivo en turbinas.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Planta",
+    "question": "¿Cuántas toneladas debía procesar la planta y cuántas procesó realmente?",
+    "learning": "Adaptado a energia: cuanta energia debia generar/procesar.",
+    "source": "MII PlantPerformance",
+    "answer": "La planta energetica debia generar 52.400 MWh en los frentes principales y genero 51.610 MWh netos simulados.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Planta",
+    "question": "¿El consumo de energía por tonelada está dentro del estándar?",
+    "learning": "Controla eficiencia del proceso.",
+    "source": "MII Energy",
+    "answer": "En energia se mide consumo interno por MWh. Termica Backup tiene el peor indicador: 0.0276 MWh internos por MWh generado.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Planta",
+    "question": "¿La calidad del concentrado o producto final cumple especificación?",
+    "learning": "Adaptado a energia: calidad de producto/servicio.",
+    "source": "MII Quality",
+    "answer": "La calidad del servicio se mantiene sobre 96%, pero Storage Norte y Termica Backup tienen limitaciones que pueden afectar continuidad.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Finanzas",
+    "question": "¿Cuál es el costo real por tonelada movida, procesada o producida?",
+    "learning": "Adaptado a energia: costo real por MWh.",
+    "source": "ERP Finance",
+    "answer": "La app presenta costo y perdida por MWh usando presupuesto, energia no generada y sobrecostos por activos detenidos.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Finanzas",
+    "question": "¿Dónde estamos sobre presupuesto?",
+    "learning": "Controla desviaciones.",
+    "source": "ERP Budget",
+    "answer": "Bodega esta 64.6% sobre presupuesto por capital inmovilizado; mantenimiento 10.2% sobre presupuesto por correctivos.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Finanzas",
+    "question": "¿Cuánto dinero se perdió por equipos detenidos?",
+    "learning": "Traduce detenciones a dinero.",
+    "source": "MII + ERP",
+    "answer": "Perdida inmediata estimada: INV-07 USD 31.500, TUR-21 USD 22.000 y TRF-03 riesgo USD 54.000.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Finanzas",
+    "question": "¿Cuánto capital está inmovilizado en inventario de repuestos?",
+    "learning": "Controla caja atrapada.",
+    "source": "ERP Inventory",
+    "answer": "Hay USD 420.000 inmovilizados en repuestos de alto valor y baja rotacion.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Ejecutivo",
+    "question": "¿La operación cumplirá la meta mensual o anual?",
+    "learning": "Evalua cumplimiento estrategico.",
+    "source": "CAP Forecast",
+    "answer": "Existe riesgo de no cumplir la meta mensual si no se recupera INV-07 y se controla TRF-03 antes del cierre.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Ejecutivo",
+    "question": "¿Qué riesgos pueden afectar continuidad operacional?",
+    "learning": "Protege negocio.",
+    "source": "CAP + BTP",
+    "answer": "TRF-03 por temperatura, INV-07 por repuesto faltante, permiso ambiental de termica y capacitaciones HV vencidas.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Transversal",
+    "question": "¿Cuánto dinero estamos perdiendo hoy por no tener visibilidad en tiempo real?",
+    "learning": "Justifica ROI.",
+    "source": "CAP ROI",
+    "answer": "La app estima perdidas visibles de USD 31.500 hoy por desviacion solar y riesgos adicionales por activos e inventario.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Transversal",
+    "question": "¿Qué ahorro potencial podemos capturar en 3, 6 o 12 meses?",
+    "learning": "Justifica compra.",
+    "source": "CAP WhatIf",
+    "answer": "Reduciendo indisponibilidad, sobreconsumo e inventario inmovilizado, el potencial de ahorro simulado supera USD 250.000 en 6 meses.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "Principal",
+    "question": "¿Qué pasa si no actuamos?",
+    "learning": "Muestra costo de inaccion.",
+    "source": "Executive Copilot",
+    "answer": "Si no se actua, se mantienen perdidas por energia no generada, aumenta riesgo de derating en TRF-03, puede vencer permiso ambiental y se inmoviliza caja en bodega.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  },
+  {
+    "category": "SAP",
+    "question": "Estado conexión MII ME CAP BTP",
+    "learning": "Valida simuladores e integracion.",
+    "source": "All",
+    "answer": "MII, ME, CAP y BTP estan activos en modo simulador dentro de la misma app.",
+    "business_value": "Permite pasar de datos aislados a decision ejecutiva accionable."
+  }
+]

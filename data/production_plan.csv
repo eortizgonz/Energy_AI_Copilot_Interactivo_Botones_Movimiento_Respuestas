@@ -1,0 +1,4 @@
+period,area,plan_mwh,actual_mwh,deviation_mwh,deviation_pct,cause,responsible,action,due_date,financial_impact_usd
+Diario,Generacion Solar Norte,5200,4850,-350,-6.7,Inversor INV-07 con indisponibilidad parcial,Gerente Operaciones,Reasignar cuadrilla y priorizar reparacion INV-07,2026-06-24,31500
+Semanal,Parque Eolico Costa,36200,37180,980,2.7,Viento sobre forecast y alta disponibilidad,Jefe Centro Control,Mantener monitoreo predictivo de turbinas T-14 y T-21,2026-06-25,-88200
+Mensual,Central Termica Backup,8900,7600,-1300,-14.6,Despacho menor por precio spot y restriccion de combustible,Gerente Comercial Energia,Actualizar forecast de despacho y consumo combustible,2026-06-28,117000

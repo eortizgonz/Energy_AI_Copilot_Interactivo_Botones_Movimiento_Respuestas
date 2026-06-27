@@ -1,0 +1,5 @@
+pain,area,question,loss_usd,driver,responsible,priority,action
+Desviacion de produccion,Operacion,Cual es la principal desviacion del dia y cuanto dinero representa?,31500,Menor generacion solar por indisponibilidad INV-07,Gerente Operaciones,Alta,Recuperar disponibilidad antes del peak horario
+Sobreconsumo energetico interno,Planta,Cuanto sobrecosto estamos generando?,12800,Auxiliares de subestacion sobre estandar,Jefe Planta,Media,Ajustar setpoints y revisar HVAC sala electrica
+Inventario critico,Bodega,Cuanto capital esta atrapado en repuestos?,420000,Transformadores y kits de palas con baja rotacion,Supply Chain,Media,Clasificar inventario ABC y liberar excedentes
+Mantenimiento correctivo,Mantenimiento,Cuanto dinero se perdio por equipos detenidos?,76000,Falla repetitiva en turbina T-21,Jefe Mantenimiento,Critica,Abrir RCA y ejecutar cambio preventivo en flota similar

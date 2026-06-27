@@ -1,0 +1,5 @@
+problem,impact,priority,responsible,due_date,status,decision_needed
+INV-07 detenido parcial,USD 31500 y 350 MWh bajo plan,Critica,Jefe Electrico,2026-06-24,En proceso,Aprobar cuadrilla extraordinaria
+TRF-03 con temperatura elevada,Riesgo de derating y perdida USD 54000,Alta,Jefe Subestacion,2026-06-24,Abierto,Autorizar redistribucion de carga
+Permiso ambiental proximo a vencer,Riesgo regulatorio para respaldo termico,Alta,Regulatory Affairs,2026-06-30,Abierto,Priorizar firma de renovacion
+Capital atrapado en inventario,USD 420000 inmovilizados,Media,Supply Chain,2026-07-05,Abierto,Definir politica inventario critico

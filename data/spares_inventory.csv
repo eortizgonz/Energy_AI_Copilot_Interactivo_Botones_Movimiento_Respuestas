@@ -1,0 +1,5 @@
+part_id,part_name,critical_for,stock,min_stock,lead_time_days,value_usd,status,supplier,arrival_date
+SP-INV-MOD-900,Modulo potencia inversor,INV-07,0,1,12,18500,Bajo stock critico,PowerParts,2026-06-26
+SP-TRF-FAN-33,Kit ventiladores transformador,TRF-03,1,2,20,9200,Bajo minimo,GridSupply,2026-07-02
+SP-TUR-GBX-SENSOR,Sensor vibracion gearbox,TUR-21,4,3,7,3400,OK,WindParts,Disponible
+SP-BAT-CELL-KIT,Kit celda bateria BESS,BAT-02,1,1,18,26000,OK alto valor,BatteryTech,Disponible

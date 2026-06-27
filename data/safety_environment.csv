@@ -1,0 +1,5 @@
+event_id,type,site,description,status,severity,owner,due_date,operation_risk
+S-100,Permiso critico,Subestacion Principal,Trabajo energizado requiere validacion LOTO,Abierto,Alta,Jefe HSE,2026-06-24,Puede detener intervencion INV-07
+S-101,Casi accidente,Parque Eolico Costa,Caida de herramienta en nacelle T-14,En investigacion,Media,Supervisor Eolico,2026-06-27,Riesgo repeticion en mantenimiento altura
+E-200,Ambiental,Central Termica Backup,Permiso de emision vence en 7 dias,Abierto,Alta,Regulatory Affairs,2026-06-30,Riesgo regulatorio
+S-102,Capacitacion,Generacion Solar Norte,2 tecnicos con capacitacion HV vencida,Abierto,Media,RRHH Operaciones,2026-06-25,Limita cuadrilla disponible

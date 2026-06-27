@@ -1,0 +1,5 @@
+area,budget_usd,actual_usd,deviation_usd,deviation_pct,driver,responsible
+Operacion,1250000,1328000,78000,6.2,Cuadrillas correctivas y perdida energia,Gerente Operaciones
+Mantenimiento,860000,948000,88000,10.2,Correctivos turbinas e inversores,Jefe Mantenimiento
+Energia interna,210000,238000,28000,13.3,Auxiliares sobre estandar,Jefe Planta
+Bodega,650000,1070000,420000,64.6,Inventario critico sobredimensionado,Supply Chain

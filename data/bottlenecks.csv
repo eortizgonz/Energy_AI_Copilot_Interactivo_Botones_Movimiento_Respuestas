@@ -1,0 +1,4 @@
+restriction,area,impact,lost_capacity_mwh,cause,responsible,recommended_action,priority
+Inversor INV-07 limitado,Generacion Solar Norte,Menor energia inyectada en horario solar,350,Modulo potencia fuera de servicio,Jefe Electrico,Despachar repuesto critico y ejecutar reparacion antes de peak,Alta
+Restriccion subestacion TRF-03,Subestacion Principal,Riesgo de derating preventivo,180,Temperatura sobre umbral,Jefe Subestacion,Aumentar ventilacion y revisar carga por feeder,Alta
+Backlog preventivo turbinas,Parque Eolico Costa,Riesgo de falla mayor,120,OT vencidas por falta de ventana operacional,Jefe Mantenimiento,Programar parada corta coordinada con forecast viento,Media

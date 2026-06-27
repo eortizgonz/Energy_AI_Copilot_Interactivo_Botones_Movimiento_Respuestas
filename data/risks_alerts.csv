@@ -1,0 +1,5 @@
+risk_id,category,alert,impact,probability,severity,priority,owner,decision_required,deadline
+R-001,Activo critico,INV-07 detenido parcial afecta cumplimiento diario,Perdida de 350 MWh y USD 31500,Alta,Alta,Critica,Gerente Operaciones,Aprobar cuadrilla extraordinaria,2026-06-24
+R-002,Seguridad,Trabajo electrico en subestacion requiere permiso critico,Riesgo personas y continuidad,Media,Alta,Alta,Jefe HSE,Validar permiso y bloqueo LOTO,2026-06-24
+R-003,Financiero,Inventario de repuestos con capital inmovilizado alto,USD 420000 atrapados,Alta,Media,Media,Supply Chain,Definir plan de optimizacion inventario,2026-07-05
+R-004,Ambiental,Permiso de emision respaldo termico proximo a vencer,Riesgo regulatorio,Baja,Alta,Alta,Regulatory Affairs,Renovar permiso operacional,2026-06-30

@@ -1,0 +1,5 @@
+asset_id,asset_type,site,status,availability_pct,downtime_hours,cause,eta_return,production_risk,financial_risk_usd,responsible
+INV-07,Inversor Solar,Generacion Solar Norte,Detenido parcial,72,6.5,Falla modulo potencia,2026-06-24 18:00,Alto,31500,Jefe Electrico
+TUR-21,Turbina Eolica,Parque Eolico Costa,Riesgo,88,2.0,Vibracion en gearbox,2026-06-25 12:00,Medio,22000,Jefe Mantenimiento
+TRF-03,Transformador,Subestacion Principal,Operativo con alerta,95,0.0,Temperatura elevada,2026-06-24 22:00,Alto,54000,Jefe Subestacion
+BAT-02,Banco Baterias BESS,Storage Norte,Limitado,81,4.0,Celda con degradacion,2026-06-26 10:00,Medio,18500,Responsable BESS
